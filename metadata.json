@@ -1,5 +1,5 @@
 {
-  "name": "See360 Restaurant Chatbot",
-  "description": "A virtual assistant for the See360 restaurant to answer user questions and assist with table reservations using the Gemini API. All AI-generated responses are intended for a Human-in-the-Loop verification before being sent to the user.",
+  "name": "Mardieli Group — Premium Real Estate Developer",
+  "description": "Premium award-worthy single-page website for Mardieli Group, a Georgian real estate developer. Features dark theme with orange accents, animated sections, project portfolio, chatbot assistant, and admin panel.",
   "requestFramePermissions": []
 }
